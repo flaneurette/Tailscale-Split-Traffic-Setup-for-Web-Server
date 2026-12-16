@@ -321,4 +321,4 @@ End.
 
 Additional useful IP reassignment script:
 
-https://github.com/activelore/Server-Scripts/blob/main/Scripts/reassign-ip.sh
+https://github.com/flaneurette/Server-Scripts/blob/main/Scripts/reassign-ip.sh
